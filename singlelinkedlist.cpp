@@ -57,6 +57,20 @@ public:
         nodeBaru->next = current;
         previous->next = nodeBaru;
       }
+      bool listEmpaty()
+      {
+        return (START == NULL);
+      }
+
+      bool search(int nim,Node *&previous, Node *&current)
+      {
+        previous = current;
+        current = current->next;
+      }
+
+     return  (current != NULL);
+
+}
 
 
       
